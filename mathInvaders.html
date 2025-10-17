@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Math Invaders</title>
+    <link rel="stylesheet" href="css/style.css">
+     <link rel="stylesheet" href="css/enemies.css">
+  </head>
+
+  <body>
+    <h1>Math Invaders</h1>
+
+    <!-- Contenedor general con flex -->
+    <div id="gameContainer">
+      <div id="correctZone" class="drop-zone">✅ Correcto</div>
+      <canvas id="gameCanvas" width="600" height="400"></canvas>
+      <div id="incorrectZone" class="drop-zone">❌ Incorrecto</div>
+    </div>
+
+    <div id="droppedOperation" style="margin-top:10px; font-weight:bold;"></div>
+
+    <button id="startGameBtn">Iniciar juego</button>
+
+    <!-- Overlay Game Over -->
+    <div id="gameOverOverlay" class="hidden">
+      <div class="gameOverBox">
+        <h1>GAME OVER</h1>
+        <p id="finalScore"></p>
+        <button onclick="restartGame()">Reiniciar</button>
+      </div>
+    </div>
+
+
+      <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+      <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth-compat.js"></script>
+      <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
+      <script src="js/firebase-config.js"></script>
+      <script src="js/logout.js"></script>
+      <script src="js/mathInvaders.js"></script>
+  </body>
+</html>

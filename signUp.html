@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Registro de jugador</title>
+  <link rel="stylesheet" href="css/register.css">
+</head>
+<body class="register-body">
+  <h2>Registro de jugador</h2>
+  <div class="register-box">
+    <input type="text" id="username" placeholder="Nombre de jugador" />
+    <input type="email" id="email" placeholder="Correo electrónico" />
+    <input type="password" id="password" placeholder="Contraseña" />
+    <button onclick="register()">Registrarse</button>
+    <p id="message"></p>
+    <p>¿Ya tienes una cuenta? <a href="index.html">Inicia sesión aquí</a></p>
+  </div>
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
+
+  <!-- Configuración de Firebase -->
+  <script src="js/firebase-config.js"></script>
+
+
+  <script src="js/register.js"></script>
+</body>
+</html>
+

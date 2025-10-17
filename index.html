@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Iniciar Sesión - Math Invaders</title>
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body class="login-body">
+  <h1>Bienvenido a Math Invaders</h1>
+
+  <div class="login-box">
+    <p>Inicia sesión para jugar</p>
+    <input type="email" id="email" placeholder="Correo electrónico" /><br />
+    <input type="password" id="password" placeholder="Contraseña" /><br />
+    <button onclick="login()">Iniciar Sesión</button>
+    <p>¿No tienes cuenta? <a href="signUp.html">Regístrate aquí</a></p>
+  </div>
+
+  <!-- Firebase SDKs y config -->
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
+  <script src="js/firebase-config.js"></script>
+
+  <script src="js/login.js"></script>
+</body>
+</html>
+

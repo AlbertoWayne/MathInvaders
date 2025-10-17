@@ -1,0 +1,36 @@
+.enemy-div{
+  font-family: "Impact", "Orbitron", sans-serif;
+  font-size: 26px;
+  font-weight: bold;
+  position: absolute;
+  text-shadow: 0 0 8px red, 0 0 12px black;
+  animation: flicker 1.5s infinite alternate;
+  user-select: none;
+  padding: 5px 10px;
+  border-radius: 8px;
+  transform: rotate(-3deg);
+}
+
+.enemy-+ {
+  color: lime;
+  text-shadow: 0 0 8px lime, 0 0 15px black;
+}
+.enemy-- {
+  color: yellow;
+  text-shadow: 0 0 8px yellow, 0 0 15px black;
+}
+.enemy-\* {
+  color: orange;
+  text-shadow: 0 0 8px orange, 0 0 15px black;
+}
+.enemy-\/ {
+  color: aqua;
+  text-shadow: 0 0 8px aqua, 0 0 15px black;
+}
+
+@keyframes flicker {
+  0%   { opacity: 1; transform: scale(1) rotate(-3deg); }
+  45%  { opacity: 0.8; transform: scale(1.05) rotate(3deg); }
+  70%  { opacity: 0.6; transform: scale(0.95) rotate(-5deg); }
+  100% { opacity: 1; transform: scale(1.1) rotate(2deg); }
+}
